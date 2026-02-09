@@ -1,0 +1,7 @@
+{
+  "name": "ExpenseVoice - Gestore Spese Vocali",
+  "description": "Un'app intelligente per tracciare le spese tramite messaggi vocali, con estrazione automatica dei dati via AI e dashboard analitica.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
